@@ -1,4 +1,3 @@
-# Workflow Components
 
 ## Steps 
 Steps are the fundamental units of execution. They encompass a specific action which is taken as well as containing the information about what should happen, if anything, one that step is completed. Each app has a set of defined actions, all of which can be made into a step. If some error occurs during the execution of the action, a step can contain a list of steps to to recover or otherwise handle the error.
