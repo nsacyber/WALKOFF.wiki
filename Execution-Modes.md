@@ -1,5 +1,3 @@
-# Execution Modes
-
 ## Manual Execution - The Dashboard
 You can manually run a workflow through the Playbook Editor of the dashboard. When you execute a workflow through the Playbook Editor, you'll see the workflow execute in real time along with the results of each step. This option is particularly good for debugging and rapidly developing your workflows. Learn more about the Playbook Editor here
 
